@@ -117,5 +117,19 @@
 ---
 
 ## Connect With Me
-- LinkedIn: https://www.linkedin.com/in/pratibimb-swain/  
-- Email: pratibimb.swain@gmail.com  
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/pratibimb-swain/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/Pratibimb-prog">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+  <a href="https://leetcode.com/prat_1706">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
+</p>
+
+--- 
