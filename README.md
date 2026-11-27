@@ -19,6 +19,14 @@
 
 ---
 
+## ⚡ GitHub Activity
+
+<p align="center">
+  <img src="https://samdev-pulse.vercel.app/api/profile?username=Pritosh2387&theme=dracula" alt="GitHub Profile Activity" />
+</p>
+
+---
+
 ## Tech Stack
 
 ### Programming Languages
